@@ -30,17 +30,17 @@
 | Greeting | `hexgrad/Kokoro-82M` | Text-to-speech → MP3 (English voice with Dutch or Armenian words) | L40S, preemptible | [Apache-2.0](https://huggingface.co/hexgrad/Kokoro-82M) |
 | Jingle | `ACE-Step/Ace-Step1.5` | Text-to-music → 8–10 s MP3 | L40S or H100, preemptible | [MIT](https://huggingface.co/ACE-Step/Ace-Step1.5) |
 | Animation | `Wan-AI/Wan2.2-I2V-A14B-Diffusers` | Image-to-video → 5 s MP4 (10 records) | H100, preemptible | [Apache-2.0](https://huggingface.co/Wan-AI/Wan2.2-I2V-A14B-Diffusers) |
-| Planner / judge | OpenAI-compatible LLM + VLM (e.g. Nebius AI Studio) | Text, vision | API | per model |
+| Planner / judge | OpenAI-compatible LLM and vision judge | Text, vision | API | per model |
 
 Kokoro has no Dutch or Armenian voice, so every greeting is spoken in English with words from Bicky's two homes mixed in:
 - Dutch on the Belgian cards ("Hallo", "Groetjes", "Gezellig", "Lekker", "Smakelijk").
 - Armenian on the Armenian cards ("Barev", "Shnorhavor").
 - Both on the mixed cards.
 
-The ASR check reports how well those words come through.
+The automatic speech check reports how well those words come through.
 
 ## 4. Pipeline & Quality Checks
-**Engine:** built on the course's MIT reference engine (`examples/mediafactory`: async tickets, resume, batch Jobs, cost accounting) with my own application profile (`application.yaml`, `prompts.yaml`, `rubric.yaml`, records). The postcard composer and the identity evaluation are my additions.
+**Pipeline:** my own pipeline: records → planner → GPU Jobs → judge → postcard composer → bucket.
 
 ```
 records.csv → Planner (LLM): copy, scene prompt, voice line, music prompt, motion prompt
@@ -51,8 +51,8 @@ records.csv → Planner (LLM): copy, scene prompt, voice line, music prompt, mot
 ```
 - **Async:** every GPU stage runs as a batch Job: one model load, many records, a job ID and ticket persisted per item, and a killed run resumes without redoing finished items. Video is the long-running ticketed stage.
 - **Acceptance criteria the judge enforces:**
-  1. **Identity:** the cat is recognisably Bicky (fur colour and markings match the reference photos). Checked by a VLM against the reference and calibrated on the human-labelled golden set.
-  2. **Scene and cleanliness:** the place or hero item is visible, with no readable text, watermark or extra cats. On audio, ASR (Whisper) finds the place name in the greeting, and the jingle meets its duration and loudness bounds.
+  1. **Identity:** the cat is recognisably Bicky (fur colour and markings match the reference photos). Checked by a vision judge against the reference and calibrated on the human-labelled golden set.
+  2. **Scene and cleanliness:** the place or hero item is visible, with no readable text, watermark or extra cats. On audio, an automatic speech check finds the place name in the greeting, and the jingle meets its duration and loudness bounds.
 - **Golden set:** about 40 generated stills that I label myself (`is_bicky`, `scene_ok`). I report judge vs human agreement (precision and recall on `is_bicky`) and use it as the quality baseline.
 - **SLO per run (initial targets):**
   - success rate ≥ 90 % accepted;
@@ -70,8 +70,8 @@ Rates (eu-north1, read 2026-11-28, [Nebius pricing](https://docs.nebius.com/comp
 | Kokoro, L40S | 100 | 1.88 s (lesson 01) | ~190 s (HW1-like) → $0.04 | ≈ **$0.08** |
 | ACE-Step, L40S | 100 | 2.88 s (lesson 01) | ~240 s *est.* → $0.05 | ≈ **$0.11** |
 | Wan2.2-I2V-A14B, H100 | 10 + 2 retries | 40.7 s (lesson 01, 640×480, 20 steps) | ~600 s *est.* → $0.13 | ≈ **$0.24** |
-| LLM planner + VLM judge | ~250 calls | — | — | ≈ **$0.30** *est.* |
+| LLM planner + vision judge | ~250 calls | — | — | ≈ **$0.30** *est.* |
 
 - **Full batch:** about **$1.50** of GPU and API per run, so roughly $0.015 per postcard (with no idle time and one Job per stage).
-- **With sharding into parallel Jobs (Module 3):** add F per extra Job.
+- **With sharding into parallel Jobs:** add F per extra Job.
 - **Development allowance:** about $10–15 for test runs, golden-set generations and reruns.
