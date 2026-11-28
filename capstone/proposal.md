@@ -27,12 +27,17 @@
 | Role | Model | Modality | Target GPU | Licence |
 |---|---|---|---|---|
 | Bicky in scene | `Qwen/Qwen-Image-Edit-2511` (pin revision on first run) | Reference-image edit → 1024×1024 PNG | H100, preemptible | [Apache-2.0](https://huggingface.co/Qwen/Qwen-Image-Edit-2511) |
-| Greeting | `hexgrad/Kokoro-82M` | Text-to-speech → MP3 (French voice for BE, English for AM/MIX) | L40S, preemptible | [Apache-2.0](https://huggingface.co/hexgrad/Kokoro-82M) |
+| Greeting | `hexgrad/Kokoro-82M` | Text-to-speech → MP3 (English voice with Dutch or Armenian words) | L40S, preemptible | [Apache-2.0](https://huggingface.co/hexgrad/Kokoro-82M) |
 | Jingle | `ACE-Step/Ace-Step1.5` | Text-to-music → 8–10 s MP3 | L40S or H100, preemptible | [MIT](https://huggingface.co/ACE-Step/Ace-Step1.5) |
 | Animation | `Wan-AI/Wan2.2-I2V-A14B-Diffusers` | Image-to-video → 5 s MP4 (10 records) | H100, preemptible | [Apache-2.0](https://huggingface.co/Wan-AI/Wan2.2-I2V-A14B-Diffusers) |
 | Planner / judge | OpenAI-compatible LLM + VLM (e.g. Nebius AI Studio) | Text, vision | API | per model |
 
-Kokoro has no Armenian voice, so Armenian cards are spoken in English with a few Armenian words ("Barev", "Shnorhavor"). The ASR check reports how well those words come through.
+Kokoro has no Dutch or Armenian voice, so every greeting is spoken in English with words from Bicky's two homes mixed in:
+- Dutch on the Belgian cards ("Hallo", "Groetjes", "Gezellig", "Lekker", "Smakelijk").
+- Armenian on the Armenian cards ("Barev", "Shnorhavor").
+- Both on the mixed cards.
+
+The ASR check reports how well those words come through.
 
 ## 4. Pipeline & Quality Checks
 **Engine:** built on the course's MIT reference engine (`examples/mediafactory`: async tickets, resume, batch Jobs, cost accounting) with my own application profile (`application.yaml`, `prompts.yaml`, `rubric.yaml`, records). The postcard composer and the identity evaluation are my additions.
