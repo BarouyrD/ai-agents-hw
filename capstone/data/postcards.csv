@@ -1,0 +1,101 @@
+id,theme,place,scene,hero_item,music_style,greeting_lang,greeting
+p001,BE,"Grand-Place, Brussels",Bicky sits on the cobblestones in front of the golden guild houses at dusk,a Belgian waffle with powdered sugar,Belgian chanson with accordion,fr,Bonjour de la Grand-Place ! Bicky garde la gaufre pour vous.
+p002,BE,"Manneken Pis, Brussels",Bicky peeks around the corner at the famous little fountain statue,a tiny costume hanger,playful brass fanfare,fr,Coucou de Bruxelles ! Bicky a trouvé le plus petit monument de la ville.
+p003,BE,"Atomium, Brussels",Bicky poses on the lawn with the shining silver spheres behind her,a model of the Atomium,retro space-age electronic,fr,Salut de l'Atomium ! Bicky rêve d'étoiles et d'atomes.
+p004,BE,"Mont des Arts, Brussels",Bicky sits on the garden steps overlooking the city skyline,a sketchbook and pencils,Brussels jazz with saxophone,fr,Bonjour du Mont des Arts ! Bicky dessine la ville pour vous.
+p005,BE,"Comic strip murals, Brussels",Bicky walks past a colourful painted comic wall,a stack of comic books,cheerful ragtime piano,fr,Bonjour de Bruxelles ! Bicky est devenue un personnage de bande dessinée.
+p006,BE,"Galeries Royales Saint-Hubert, Brussels",Bicky window-shops under the glass arcade roof,a box of Belgian pralines,elegant waltz with strings,fr,Douceurs de Bruxelles ! Bicky a choisi les meilleures pralines.
+p007,BE,"Parc du Cinquantenaire, Brussels",Bicky stretches on the grass below the triumphal arch,a red kite,bright marching band,fr,Bonjour du Cinquantenaire ! Bicky fait voler son cerf-volant.
+p008,BE,Bruges canals,Bicky rides in a small boat gliding past brick houses and swans,a swan feather,Flemish folk with fiddle,fr,Bonjour de Bruges ! Bicky salue les cygnes du canal.
+p009,BE,Belfry of Bruges,Bicky looks up at the tall medieval belfry from the market square,a little brass bell,carillon bell melody,fr,Ding dong de Bruges ! Bicky écoute le carillon.
+p010,BE,"Minnewater, Bruges",Bicky sits on the stone bridge by the Lake of Love,a heart-shaped leaf,gentle romantic guitar,fr,Avec amour du Lac d'Amour ! Bicky vous envoie un câlin.
+p011,BE,Bruges lace shop,Bicky naps on a cushion surrounded by delicate lace,a lace doily,soft music box,fr,Bonjour de Bruges ! Bicky fait la sieste sur la dentelle.
+p012,BE,"Gravensteen, Ghent",Bicky stands guard on the wall of the medieval castle,a toy knight's shield,medieval lute and drum,fr,Salut de Gand ! Bicky protège le château.
+p013,BE,"Graslei, Ghent",Bicky sits by the river with the historic gabled houses reflected in the water,a paper boat,Flemish folk with fiddle,fr,Bonjour de Gand ! Bicky fait naviguer son petit bateau.
+p014,BE,"St. Bavo's Cathedral, Ghent",Bicky sits on the steps of the gothic cathedral in soft morning light,a painted wooden panel,Gregorian-inspired choir,fr,Paix de Gand ! Bicky admire la cathédrale.
+p015,BE,Antwerp Central Station,Bicky waits on a platform under the grand iron and glass dome,an old train ticket,Brussels jazz with saxophone,fr,Bonjour d'Anvers ! Bicky attend le train de la gare la plus belle.
+p016,BE,"Grote Markt, Antwerp",Bicky sits beside the Brabo fountain in the market square,a sparkling diamond toy,Belgian chanson with accordion,fr,Salut d'Anvers ! Bicky a trouvé un diamant.
+p017,BE,Antwerp harbour,Bicky watches big ships from the riverside quay,a sailor's cap,sea shanty with accordion,fr,Ahoy d'Anvers ! Bicky part à l'aventure.
+p018,BE,"Rubens House, Antwerp",Bicky poses in a baroque garden like a model for a painting,a painter's palette,baroque harpsichord,fr,Bonjour d'Anvers ! Bicky pose pour un tableau.
+p019,BE,"Mechelen, St. Rumbold's Tower",Bicky sits on a rooftop near the carillon tower,a tiny carillon bell,carillon bell melody,fr,Bonjour de Malines ! Bicky sonne les cloches.
+p020,BE,Leuven Old Market,Bicky lounges at a cafe terrace on the lively square,a stack of university books,upbeat student folk,fr,Salut de Louvain ! Bicky révise ses leçons.
+p021,BE,Leuven Town Hall,Bicky sits before the ornate gothic town hall,a scroll with a seal,elegant waltz with strings,fr,Bonjour de Louvain ! Bicky visite l'hôtel de ville.
+p022,BE,Dinant,Bicky sits on the riverbank with the citadel and onion-domed church behind,a golden saxophone,Brussels jazz with saxophone,fr,"Bonjour de Dinant, ville du saxophone ! Bicky joue un petit air."
+p023,BE,Durbuy,Bicky explores a tiny cobbled street in the smallest town,a basket of wild berries,Walloon folk with flute,fr,Bonjour de Durbuy ! Bicky visite la plus petite ville du monde.
+p024,BE,The Ardennes forest,Bicky walks a leafy trail between tall trees in autumn,a pinecone,Walloon folk with flute,fr,Bonjour des Ardennes ! Bicky part en randonnée.
+p025,BE,Namur Citadel,Bicky perches on the citadel wall above the meeting of two rivers,a little telescope,bright marching band,fr,Salut de Namur ! Bicky regarde les deux rivières.
+p026,BE,Liège Guillemins station,Bicky sits under the white wave-shaped roof of the station,a Liège waffle,retro space-age electronic,fr,Bonjour de Liège ! Bicky goûte une vraie gaufre de Liège.
+p027,BE,"Montagne de Bueren, Liège",Bicky sits halfway up the long staircase with the city below,a little flag,Belgian chanson with accordion,fr,Bonjour de Liège ! Bicky a monté les 374 marches.
+p028,BE,Spa,Bicky relaxes by a steaming thermal fountain,a tiny towel,soft music box,fr,Détente de Spa ! Bicky prend soin d'elle.
+p029,BE,Ostend beach,Bicky sits on the sand with colourful beach huts behind her,a seashell,sea shanty with accordion,fr,Bonjour de la mer du Nord ! Bicky a trouvé un coquillage.
+p030,BE,De Haan,Bicky strolls past the charming belle-époque villas by the sea,a striped beach ball,cheerful ragtime piano,fr,Bonjour du Coq ! Bicky profite de la plage.
+p031,BE,Belgian frites stand,Bicky sits next to a cone of golden fries on a market stall,a cone of Belgian fries,playful brass fanfare,fr,Bon appétit ! Bicky partage ses frites belges.
+p032,BE,Belgian chocolate workshop,Bicky watches melted chocolate pour into moulds,a chocolate cat figure,elegant waltz with strings,fr,Bonjour de Belgique ! Bicky a fait un chat en chocolat.
+p033,BE,Belgian cafe,Bicky sits at a wooden table in a cozy cafe with lace curtains,a speculoos biscuit and a cup of cocoa,Brussels jazz with saxophone,fr,Bonjour ! Bicky vous offre un speculoos.
+p034,BE,"Flower carpet, Grand-Place",Bicky tiptoes beside a giant carpet of begonias,a red begonia,elegant waltz with strings,fr,Bonjour du tapis de fleurs ! Bicky adore les bégonias.
+p035,BE,"Tulip and canal fields, Flanders",Bicky sits among poppies near a windmill in the Flemish countryside,a red poppy,Flemish folk with fiddle,fr,Bonjour des Flandres ! Bicky se promène dans les champs.
+p036,BE,Binche carnival,Bicky watches a parade of masked dancers with ostrich-feather hats,an orange,bright marching band,fr,Bonjour du carnaval de Binche ! Bicky danse avec les Gilles.
+p037,BE,Waterloo,Bicky sits at the foot of the Lion's Mound in green fields,a toy lion,bright marching band,fr,Bonjour de Waterloo ! Bicky est brave comme un lion.
+p038,BE,Hoeilaart greenhouses,Bicky sits among grapevines in a glass greenhouse,a bunch of grapes,gentle romantic guitar,fr,Bonjour de Hoeilaart ! Bicky cueille du raisin.
+p039,BE,"Belgian Christmas market, Brussels",Bicky sits by a wooden chalet with fairy lights and a skating rink,a warm cup of mulled cider,carillon bell melody,fr,Joyeux Noël de Bruxelles ! Bicky vous envoie de la chaleur.
+p040,BE,Pairi Daiza park,Bicky sits in an exotic garden with a pagoda in the background,a bamboo leaf,soft music box,fr,Bonjour de Pairi Daiza ! Bicky fait le tour du monde en Belgique.
+p041,AM,Khor Virap,Bicky sits on the monastery wall with snowy Mount Ararat towering behind,a pomegranate,Armenian folk with duduk,en,Barev from Khor Virap! Bicky says hello to Mount Ararat.
+p042,AM,Garni Temple,Bicky sits on the ancient steps of the temple at sunset,a basket of apricots,Armenian folk with duduk,en,Barev from Garni! Bicky found the sunniest step in Armenia.
+p043,AM,Geghard Monastery,Bicky sits at the carved stone entrance of the cave monastery,a small candle,Komitas-style choir,en,Peace from Geghard! Bicky lights a candle for you.
+p044,AM,Lake Sevan,Bicky sits on the peninsula with the blue lake and Sevanavank church behind,a fish-shaped cookie,Armenian folk with duduk,en,Barev from Lake Sevan! Bicky loves the blue water.
+p045,AM,Tatev Monastery,Bicky rides the aerial tramway cabin over a deep green gorge,a mountain flower,Armenian folk with duduk,en,Barev from Tatev! Bicky is flying over the gorge.
+p046,AM,Yerevan Cascade,Bicky sits on the giant white staircase with the city and Ararat behind,a modern art sculpture toy,Armenian jazz with duduk,en,Barev from Yerevan! Bicky climbed the Cascade.
+p047,AM,"Republic Square, Yerevan",Bicky sits by the singing fountains in the pink stone square at night,a light-up balloon,festive zurna and dhol,en,Barev from Republic Square! Bicky watches the fountains dance.
+p048,AM,"Vernissage market, Yerevan","Bicky sits among carpets, wooden crafts and paintings at an open-air market",a small handwoven carpet,kanun and dhol dance,en,Barev from Vernissage! Bicky found a carpet just her size.
+p049,AM,"Matenadaran, Yerevan",Bicky sits beside old illuminated manuscripts,an ancient manuscript,Komitas-style choir,en,Barev from Matenadaran! Bicky reads the oldest books.
+p050,AM,"Mother Armenia statue, Yerevan",Bicky sits in Victory Park below the tall statue,a little Armenian flag,bright Armenian march,en,Barev from Victory Park! Bicky stands proud.
+p051,AM,Yerevan GUM market,Bicky sits among piles of dried fruits and spices,a string of sujukh walnut candy,kanun and dhol dance,en,Barev from the market! Bicky tried sujukh.
+p052,AM,Zvartnots Cathedral ruins,Bicky sits among the round ancient columns,a carved stone eagle,Komitas-style choir,en,Barev from Zvartnots! Bicky explores the ancient ruins.
+p053,AM,Etchmiadzin Cathedral,Bicky sits in the courtyard of the ancient cathedral,a cross-stone (khachkar) miniature,Komitas-style choir,en,Peace from Etchmiadzin! Bicky sends a blessing.
+p054,AM,Noravank Monastery,Bicky sits on red cliffs near the monastery in golden light,a red rock,Armenian folk with duduk,en,Barev from Noravank! Bicky loves the red cliffs.
+p055,AM,Areni village,Bicky sits between rows of grapevines in the wine valley,a bunch of Areni grapes,kochari folk dance,en,Barev from Areni! Bicky helps with the grape harvest.
+p056,AM,Dilijan,Bicky sits on the wooden balcony of an old house in a forest town,a jar of mountain honey,Armenian folk with duduk,en,Barev from Dilijan! Bicky breathes the forest air.
+p057,AM,Haghpat Monastery,Bicky sits on a mossy stone wall of the monastery in the hills,a bundle of wild herbs,Komitas-style choir,en,Barev from Haghpat! Bicky found a quiet spot.
+p058,AM,Jermuk,Bicky sits by the tall waterfall in the spa town,a cup of mineral water,gentle kanun melody,en,Barev from Jermuk! Bicky splashes by the waterfall.
+p059,AM,Amberd Fortress,Bicky sits on the fortress wall on Mount Aragats' slopes,a knight's helmet toy,bright Armenian march,en,Barev from Amberd! Bicky guards the fortress in the clouds.
+p060,AM,Mount Aragats,Bicky sits on a snowy rock beside a mountain lake,a snowflake,Armenian folk with duduk,en,Barev from Aragats! Bicky reached the top.
+p061,AM,Gyumri,Bicky walks a street of black-stone houses with carved balconies,a ceramic pot,kochari folk dance,en,Barev from Gyumri! Bicky loves the old streets.
+p062,AM,Armenian alphabet monument,Bicky sits among the giant stone letters on the hillside,a stone letter carving,Komitas-style choir,en,Barev from the Alphabet Park! Bicky is learning letters.
+p063,AM,Lavash bakery,Bicky watches flatbread being baked in a clay tonir oven,a sheet of lavash,kanun and dhol dance,en,Barev from the bakery! Bicky smells fresh lavash.
+p064,AM,"Apricot orchard, Ararat valley",Bicky sits under an apricot tree full of orange fruit,a golden apricot,Armenian folk with duduk,en,Barev from the Ararat valley! Bicky picked an apricot for you.
+p065,AM,Pomegranate market stall,Bicky sits behind a pyramid of red pomegranates,a split pomegranate,festive zurna and dhol,en,Barev! Bicky shares a pomegranate for good luck.
+p066,AM,Armenian carpet workshop,Bicky naps on a colourful handwoven carpet,a ball of wool yarn,gentle kanun melody,en,Barev! Bicky helps weave a carpet.
+p067,AM,Duduk player's courtyard,Bicky sits beside an old musician playing the duduk under a vine,a small apricot-wood duduk,Armenian folk with duduk,en,Barev! Bicky listens to the duduk.
+p068,AM,Armenian wedding dance,Bicky watches a circle of dancers in a village square,a festive ribbon,kochari folk dance,en,Shnorhavor! Bicky joins the dance.
+p069,AM,Vardavar water festival,Bicky dodges splashes in a joyful street water festival,a water bucket,festive zurna and dhol,en,Happy Vardavar! Bicky is trying not to get wet.
+p070,AM,Armenian New Year table,"Bicky sits by a table of gata, dried fruits and nuts",a slice of gata,festive zurna and dhol,en,Shnorhavor Nor Tari! Bicky wishes you a sweet new year.
+p071,AM,Selim caravanserai,Bicky rests in the stone caravanserai on the old silk road,a silk scarf,Armenian folk with duduk,en,Barev from the Silk Road! Bicky rests like a traveller.
+p072,AM,Goris,Bicky sits near the fairy-chimney cave rocks of the old town,a mulberry,Armenian folk with duduk,en,Barev from Goris! Bicky found the stone towers.
+p073,AM,"Lake Parz, Dilijan",Bicky sits on a wooden pier by a calm forest lake,a paper boat,gentle kanun melody,en,Barev from Lake Parz! Bicky watches the still water.
+p074,AM,Sevanavank stairs,Bicky climbs the stone stairs toward the lakeside churches,a smooth lake pebble,Komitas-style choir,en,Barev from Sevanavank! Bicky climbed all the stairs.
+p075,AM,Yerevan Opera House,Bicky sits at the front steps of the round opera building at dusk,a tiny ballet slipper,Armenian jazz with duduk,en,Barev from the Opera! Bicky is ready for the show.
+p076,AM,"Northern Avenue, Yerevan",Bicky sits on a bench watching street musicians,a violin bow,Armenian jazz with duduk,en,Barev from Northern Avenue! Bicky loves street music.
+p077,AM,Saghmosavank,Bicky sits on the edge of the Kasagh gorge by the monastery,a sprig of thyme,Komitas-style choir,en,Barev from Saghmosavank! Bicky looks over the gorge.
+p078,AM,Wings of Tatev cable car station,Bicky waves from the station with mountains all around,a ticket stub,bright Armenian march,en,Barev! Bicky rode the longest cable car.
+p079,AM,Hrazdan gorge,Bicky sits on a rock by the river below the Yerevan bridges,a smooth river stone,gentle kanun melody,en,Barev from Hrazdan gorge! Bicky found a cool spot.
+p080,AM,Armenian winter village,Bicky sits on a snowy fence by a stone house with smoke from the chimney,a knitted wool sock,Armenian folk with duduk,en,Barev from a snowy village! Bicky stays warm.
+p081,MIX,Mount Ararat view,"Bicky enjoys a Belgian waffle topped with Armenian apricot jam, Ararat behind",a waffle with apricot jam,duduk and accordion duet,en,Barev and bonjour! Bicky mixes her two homes in one bite.
+p082,MIX,Bruges canal,A duduk player and an accordion player perform on a canal boat while Bicky listens,a duduk and an accordion,duduk and accordion duet,en,Barev from Bruges! Bicky brought Armenian music to Belgium.
+p083,MIX,"Grand-Place, Brussels",Bicky sits on a small Armenian carpet on the Grand-Place cobblestones,a handwoven Armenian carpet,duduk and accordion duet,en,Bonjour and barev! Bicky's carpet flew from Yerevan to Brussels.
+p084,MIX,Garni Temple,Bicky offers a box of Belgian pralines on the steps of Garni,a box of Belgian pralines,carillon and duduk,en,Barev from Garni! Bicky brought chocolate from Belgium.
+p085,MIX,Lake Sevan,Bicky eats a cone of Belgian fries on the shore of Lake Sevan,a cone of Belgian fries,Armenian jazz with saxophone,en,Barev from Sevan! Bicky never travels without frites.
+p086,MIX,"Atomium, Brussels",Bicky holds a pomegranate in front of the Atomium,a pomegranate,retro electronic with duduk,en,Bonjour from the Atomium! Bicky brought a pomegranate from Armenia.
+p087,MIX,Yerevan Cascade,Bicky reads a Belgian comic book on the Cascade steps,a Belgian comic book,Armenian jazz with saxophone,en,Barev from Yerevan! Bicky shares Belgian comics with Armenia.
+p088,MIX,Ghent and Yerevan,Bicky stands on a bridge where a Ghent gabled house meets pink Yerevan tuff stone,a two-coloured flag ribbon,duduk and accordion duet,en,"Two homes, one cat! Bicky sends love from Ghent and Yerevan."
+p089,MIX,"Christmas market, Brussels",Bicky shares gata and speculoos at a Christmas chalet,gata and speculoos,carillon and duduk,en,Merry Christmas and Shnorhavor! Bicky shares sweets from both homes.
+p090,MIX,Tatev cable car,Bicky rides the Tatev cable car holding a Belgian waffle,a Liège waffle,duduk and accordion duet,en,Barev from Tatev! Bicky brought a waffle up the mountain.
+p091,MIX,Antwerp harbour,Bicky watches a ship named Ararat unload apricots in Antwerp harbour,a crate of apricots,sea shanty with duduk,en,Bonjour from Antwerp! Bicky's apricots arrived from Armenia.
+p092,MIX,Areni vineyard,Bicky toasts with a cup of grape juice and a Belgian chocolate in an Armenian vineyard,grape juice and a chocolate,kochari dance with accordion,en,Barev from Areni! Bicky celebrates with Belgian chocolate.
+p093,MIX,Mechelen carillon,A carillon in Mechelen plays an Armenian folk melody while Bicky listens on the roof,a sheet of Komitas music,carillon and duduk,en,Bonjour from Mechelen! Bicky hears Armenian songs on Belgian bells.
+p094,MIX,Bicky's home,Bicky sits on a windowsill with a Belgian and an Armenian postcard pinned beside her,two postcards,gentle kanun and guitar,en,Hello from home! Bicky is Belgian by birth and Armenian by heart.
+p095,MIX,Ardennes and Dilijan forests,Bicky walks a forest trail that is half Ardennes oaks and half Dilijan pines,a pinecone and an acorn,duduk and accordion duet,en,Barev and bonjour from the forest! Bicky feels at home in both.
+p096,MIX,Ostend beach and Lake Sevan,Bicky builds a sandcastle shaped like Sevanavank on a Belgian beach,a sand bucket,sea shanty with duduk,en,Bonjour from Ostend! Bicky built an Armenian church in the sand.
+p097,MIX,Vernissage market,Bicky sells Belgian lace next to Armenian carpets at the Vernissage,Belgian lace and an Armenian carpet,kanun and accordion,en,Barev from Vernissage! Bicky opened a Belgian lace stall.
+p098,MIX,Binche carnival and Vardavar,Bicky dances in a parade where Gilles and Vardavar splashers celebrate together,an orange and a water cup,festive zurna and brass band,en,Party time! Bicky joins the carnival from both homes.
+p099,MIX,Manneken Pis,The Manneken Pis wears a tiny Armenian taraz costume while Bicky watches,a tiny Armenian costume,duduk and brass fanfare,en,Bonjour from Brussels! Bicky dressed the Manneken Pis in Armenian clothes.
+p100,MIX,Night sky over Ararat and Brussels,Bicky sits on a crescent moon above Ararat on one side and Brussels on the other,a shining star,Komitas-style choir with carillon,en,Good night from Bicky! Two homes under the same stars.
