@@ -1,0 +1,22 @@
+{
+  "model": "Efficient-Large-Model/Sana_1600M_1024px_diffusers",
+  "size": "1024x1024",
+  "num_inference_steps": 20,
+  "guidance_scale": 4.5,
+  "negative_prompt": "text, letters, watermark, people, blurry",
+  "seed": 7,
+  "character": "A small red fox with round brass spectacles and a long green knitted scarf",
+  "style": "whimsical children's storybook illustration, soft watercolor, warm glowing light, gentle falling snow, no text",
+  "scenes": [
+    {"name": "teddy-bear", "scene": "carries a wrapped teddy bear through a snowy pine forest at dusk"},
+    {"name": "red-bicycle", "scene": "pushes a small red bicycle with a bow up a snowy hill toward a cottage"},
+    {"name": "telescope", "scene": "sets a brass telescope on the snow beside a cottage under a starry sky"},
+    {"name": "toy-train", "scene": "pulls a wooden toy train on a sled across a frozen pond"},
+    {"name": "paint-set", "scene": "places a box of watercolor paints on a cottage doorstep lit by a lantern"},
+    {"name": "kite", "scene": "flies a bright kite tied with a ribbon over a snowy meadow"},
+    {"name": "dinosaur", "scene": "hugs a green plush dinosaur next to a decorated Christmas tree"},
+    {"name": "football", "scene": "balances a leather football on its nose by a snowy garden fence"},
+    {"name": "storybook", "scene": "reads a big storybook by a crackling fireplace inside a cozy cottage"},
+    {"name": "violin", "scene": "carries a small violin case across a moonlit snowy bridge"}
+  ]
+}

@@ -1,0 +1,153 @@
+{
+  "schema_version": 1,
+  "mode": "endpoint",
+  "startup_s": 136.0,
+  "ready_wait_s": 55.0,
+  "load_s": null,
+  "latency_s": [
+    5.982,
+    2.12,
+    2.19,
+    2.11,
+    2.092,
+    2.153,
+    2.23,
+    2.066,
+    2.203,
+    2.177
+  ],
+  "lifecycle": {
+    "created_at": "2026-11-28T20:32:38Z",
+    "running_at": "2026-11-28T20:34:54Z",
+    "ready_at": "2026-11-28T20:35:49Z",
+    "gen_finished_at": "2026-11-28T20:36:55+00:00"
+  },
+  "config": {
+    "model": "Efficient-Large-Model/Sana_1600M_1024px_diffusers",
+    "size": "1024x1024",
+    "num_inference_steps": 20,
+    "guidance_scale": 4.5,
+    "negative_prompt": "text, letters, watermark, people, blurry",
+    "seed": 7,
+    "character": "A small red fox with round brass spectacles and a long green knitted scarf",
+    "style": "whimsical children's storybook illustration, soft watercolor, warm glowing light, gentle falling snow, no text",
+    "scenes": [
+      {
+        "name": "teddy-bear",
+        "scene": "carries a wrapped teddy bear through a snowy pine forest at dusk"
+      },
+      {
+        "name": "red-bicycle",
+        "scene": "pushes a small red bicycle with a bow up a snowy hill toward a cottage"
+      },
+      {
+        "name": "telescope",
+        "scene": "sets a brass telescope on the snow beside a cottage under a starry sky"
+      },
+      {
+        "name": "toy-train",
+        "scene": "pulls a wooden toy train on a sled across a frozen pond"
+      },
+      {
+        "name": "paint-set",
+        "scene": "places a box of watercolor paints on a cottage doorstep lit by a lantern"
+      },
+      {
+        "name": "kite",
+        "scene": "flies a bright kite tied with a ribbon over a snowy meadow"
+      },
+      {
+        "name": "dinosaur",
+        "scene": "hugs a green plush dinosaur next to a decorated Christmas tree"
+      },
+      {
+        "name": "football",
+        "scene": "balances a leather football on its nose by a snowy garden fence"
+      },
+      {
+        "name": "storybook",
+        "scene": "reads a big storybook by a crackling fireplace inside a cozy cottage"
+      },
+      {
+        "name": "violin",
+        "scene": "carries a small violin case across a moonlit snowy bridge"
+      }
+    ]
+  },
+  "assets": [
+    {
+      "file": "asset-00-teddy-bear.png",
+      "prompt": "A small red fox with round brass spectacles and a long green knitted scarf carries a wrapped teddy bear through a snowy pine forest at dusk. whimsical children's storybook illustration, soft watercolor, warm glowing light, gentle falling snow, no text",
+      "bytes": 2045191,
+      "sha256": "13b19d84d63f03b6201120b490f991452a086dc0f3f240dde5742ba81d4fbab1"
+    },
+    {
+      "file": "asset-01-red-bicycle.png",
+      "prompt": "A small red fox with round brass spectacles and a long green knitted scarf pushes a small red bicycle with a bow up a snowy hill toward a cottage. whimsical children's storybook illustration, soft watercolor, warm glowing light, gentle falling snow, no text",
+      "bytes": 1997932,
+      "sha256": "c91910c3e803fe2e63f4cec1e0fd992a6c83a538eba1be666e8694c71406d21a"
+    },
+    {
+      "file": "asset-02-telescope.png",
+      "prompt": "A small red fox with round brass spectacles and a long green knitted scarf sets a brass telescope on the snow beside a cottage under a starry sky. whimsical children's storybook illustration, soft watercolor, warm glowing light, gentle falling snow, no text",
+      "bytes": 2031383,
+      "sha256": "8a03d0281f507ae31d93d5cb3b69111f8e0d05ea9e7d336a5c6825fe8abee12e"
+    },
+    {
+      "file": "asset-03-toy-train.png",
+      "prompt": "A small red fox with round brass spectacles and a long green knitted scarf pulls a wooden toy train on a sled across a frozen pond. whimsical children's storybook illustration, soft watercolor, warm glowing light, gentle falling snow, no text",
+      "bytes": 1993288,
+      "sha256": "8ec0caca7898b65c4ba9c4ceeb958fef7e2a1e4e069343021ea7db0b53bc6195"
+    },
+    {
+      "file": "asset-04-paint-set.png",
+      "prompt": "A small red fox with round brass spectacles and a long green knitted scarf places a box of watercolor paints on a cottage doorstep lit by a lantern. whimsical children's storybook illustration, soft watercolor, warm glowing light, gentle falling snow, no text",
+      "bytes": 2011993,
+      "sha256": "08b3a0da06eb46c92a205dc63df6475771efa13d6b8d63f71998f9c87719a683"
+    },
+    {
+      "file": "asset-05-kite.png",
+      "prompt": "A small red fox with round brass spectacles and a long green knitted scarf flies a bright kite tied with a ribbon over a snowy meadow. whimsical children's storybook illustration, soft watercolor, warm glowing light, gentle falling snow, no text",
+      "bytes": 1584965,
+      "sha256": "6acc0e7cddbafe6737c2aa0620161f34a68c2af21bfc22ac8257928d4781e31b"
+    },
+    {
+      "file": "asset-06-dinosaur.png",
+      "prompt": "A small red fox with round brass spectacles and a long green knitted scarf hugs a green plush dinosaur next to a decorated Christmas tree. whimsical children's storybook illustration, soft watercolor, warm glowing light, gentle falling snow, no text",
+      "bytes": 1969043,
+      "sha256": "34a388b37d1994149085e88fa4b0c9d1b3b9f692897b798653c2c01acf198235"
+    },
+    {
+      "file": "asset-07-football.png",
+      "prompt": "A small red fox with round brass spectacles and a long green knitted scarf balances a leather football on its nose by a snowy garden fence. whimsical children's storybook illustration, soft watercolor, warm glowing light, gentle falling snow, no text",
+      "bytes": 2139659,
+      "sha256": "a34eb01bf001119cdfcf9ff9d75ecf7278e7747aa523e0d66998fc1b93b1524c"
+    },
+    {
+      "file": "asset-08-storybook.png",
+      "prompt": "A small red fox with round brass spectacles and a long green knitted scarf reads a big storybook by a crackling fireplace inside a cozy cottage. whimsical children's storybook illustration, soft watercolor, warm glowing light, gentle falling snow, no text",
+      "bytes": 1893677,
+      "sha256": "efe9d04ede781e31d34764c3932a98f61c1927689391a35ef5e18f92e757a8dd"
+    },
+    {
+      "file": "asset-09-violin.png",
+      "prompt": "A small red fox with round brass spectacles and a long green knitted scarf carries a small violin case across a moonlit snowy bridge. whimsical children's storybook illustration, soft watercolor, warm glowing light, gentle falling snow, no text",
+      "bytes": 1898119,
+      "sha256": "fe09c549b721a026fcf175c311ccb5ca086649a60dee0239777ca7234ceaf1b2"
+    }
+  ],
+  "status": "completed",
+  "client_measured": {
+    "running_at_assumed": "2026-11-28T20:36:29+00:00",
+    "ready_wait_s": 0.133,
+    "note": "script started after the model was already loaded"
+  },
+  "server_load_s": 48.0,
+  "timing_source": "startup/ready from `nebius ai logs --timestamps`; latency_s from client",
+  "env": {
+    "platform": "gpu-l40s-a",
+    "preset": "1gpu-8vcpu-32gb",
+    "preemptible": true,
+    "region": "eu-north1"
+  }
+}
