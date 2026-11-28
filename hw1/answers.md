@@ -13,7 +13,7 @@ Price: L40S preemptible `$0.7492/h` for the whole preset ($0.65 GPU + 8 × $0.00
 | cost/asset F/N + c at N = 1 / 10 / 100 / 1000 | 0.0402 / 0.00443 / 0.000848 / 0.000490 |
 | actual billable (Create → Stop 20:38:15Z), incl. 120 s idle | 337 s / $0.0701 |
 
-**Q1 Idea.** Fox's Gift Delivery: a small red fox in round spectacles and a green scarf brings a different wished-for toy to a snowy cottage, in ten storybook scenes. I picked it because it becomes a personalised holiday card for any child (swap in their wishlist item), which is exactly what Homework 3 and my capstone scale to 200 kids.
+**Q1 Idea.** Fox's Gift Delivery: a small red fox in round spectacles and a green scarf brings a different wished-for toy to a snowy cottage, in ten storybook scenes. I picked it because it becomes a personalised holiday card for any child (swap in the toy they wished for), and I can reuse it in Homework 3.
 
 **Q2 Model.** Sana 1.6B (`Efficient-Large-Model/Sana_1600M_1024px_diffusers`), 1024×1024, 20 steps, guidance 4.5, seed 7
 
